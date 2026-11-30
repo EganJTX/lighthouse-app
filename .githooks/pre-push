@@ -1,0 +1,4 @@
+#!/bin/sh
+# Blocks a push if anything personal would be published.
+# Enable once per clone:  git config core.hooksPath .githooks
+exec node "$(git rev-parse --show-toplevel)/scripts/prepush-check.js"
